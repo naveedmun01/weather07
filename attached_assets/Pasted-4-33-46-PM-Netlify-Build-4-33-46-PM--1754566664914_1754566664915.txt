@@ -1,0 +1,65 @@
+4:33:46 PM: Netlify Build                                                 
+4:33:46 PM: ────────────────────────────────────────────────────────────────
+4:33:46 PM: ​
+4:33:46 PM: ❯ Version
+4:33:46 PM:   @netlify/build 35.0.2
+4:33:46 PM: ​
+4:33:46 PM: ❯ Flags
+4:33:46 PM:   accountId: 6889e6c526fa4b0c6fe0cd63
+4:33:46 PM:   baseRelDir: true
+4:33:46 PM:   buildId: 68948ef910731292317ac244
+4:33:46 PM:   deployId: 68948ef910731292317ac246
+4:33:46 PM: ​
+4:33:46 PM: ❯ Current directory
+4:33:46 PM:   /opt/build/repo
+4:33:46 PM: ​
+4:33:46 PM: ❯ Config file
+4:33:46 PM:   /opt/build/repo/netlify.toml
+4:33:46 PM: ​
+4:33:46 PM: ❯ Context
+4:33:46 PM:   production
+4:33:46 PM: ​
+4:33:46 PM: ❯ Installing extensions
+4:33:46 PM:    - neon
+4:34:22 PM: ​
+4:34:22 PM: ❯ Loading extensions
+4:34:22 PM:    - neon
+4:34:23 PM: ​
+4:34:23 PM: build.command from netlify.toml                               
+4:34:23 PM: ────────────────────────────────────────────────────────────────
+4:34:23 PM: ​
+4:34:23 PM: $ npm run build
+4:34:23 PM: > rest-express@1.0.0 build
+4:34:23 PM: > vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist
+4:34:23 PM: sh: 1: vite: not found
+4:34:23 PM: ​
+4:34:23 PM: "build.command" failed                                        
+4:34:23 PM: ────────────────────────────────────────────────────────────────
+4:34:23 PM: ​
+4:34:23 PM:   Error message
+4:34:23 PM:   Command failed with exit code 127: npm run build (https://ntl.fyi/exit-code-127)
+4:34:23 PM: ​
+4:34:23 PM:   Error location
+4:34:23 PM:   In build.command from netlify.toml:
+4:34:23 PM:   npm run build
+4:34:23 PM: ​
+4:34:23 PM:   Resolved config
+4:34:23 PM:   build:
+4:34:23 PM:     command: npm run build
+4:34:23 PM:     commandOrigin: config
+4:34:23 PM:     environment:
+4:34:23 PM:       - VITE_OPENWEATHER_API
+4:34:23 PM:       - NODE_VERSION
+4:34:23 PM:       - VITE_OPENWEATHER_API_KEY
+4:34:23 PM:       - NODE_ENV
+4:34:23 PM:     publish: /opt/build/repo/dist
+4:34:23 PM:     publishOrigin: config
+4:34:23 PM:   redirects:
+4:34:24 PM: Failed during stage 'building site': Build script returned non-zero exit code: 2 (https://ntl.fyi/exit-code-2)
+4:34:24 PM:     - from: /*
+      status: 200
+      to: /index.html
+  redirectsOrigin: config
+4:34:24 PM: Build failed due to a user error: Build script returned non-zero exit code: 2
+4:34:24 PM: Failing build: Failed to build site
+4:34:24 PM: Finished processing build request in 1m9.216s

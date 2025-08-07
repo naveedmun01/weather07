@@ -1,0 +1,81 @@
+5:06:46 PM: Netlify Build                                                 
+5:06:46 PM: ────────────────────────────────────────────────────────────────
+5:06:46 PM: ​
+5:06:46 PM: ❯ Version
+5:06:46 PM:   @netlify/build 35.0.2
+5:06:46 PM: ​
+5:06:46 PM: ❯ Flags
+5:06:46 PM:   accountId: 6889e6c526fa4b0c6fe0cd63
+5:06:46 PM:   baseRelDir: true
+5:06:46 PM:   buildId: 689496c0919ce9ca59928995
+5:06:46 PM:   deployId: 689496c0919ce9ca59928997
+5:06:46 PM: ​
+5:06:46 PM: ❯ Current directory
+5:06:46 PM:   /opt/build/repo
+5:06:46 PM: ​
+5:06:46 PM: ❯ Config file
+5:06:46 PM:   /opt/build/repo/netlify.toml
+5:06:46 PM: ​
+5:06:46 PM: ❯ Context
+5:06:46 PM:   production
+5:06:46 PM: ​
+5:06:46 PM: ❯ Installing extensions
+5:06:46 PM:    - neon
+5:07:12 PM: ​
+5:07:12 PM: ❯ Loading extensions
+5:07:12 PM:    - neon
+5:07:14 PM: ​
+5:07:14 PM: build.command from netlify.toml                               
+5:07:14 PM: ────────────────────────────────────────────────────────────────
+5:07:14 PM: ​
+5:07:14 PM: $ npm install && npx vite build
+5:07:15 PM: up to date, audited 386 packages in 999ms
+5:07:15 PM: 53 packages are looking for funding
+5:07:15 PM:   run `npm fund` for details
+5:07:15 PM: 3 low severity vulnerabilities
+5:07:15 PM: To address all issues, run:
+5:07:15 PM:   npm audit fix
+5:07:15 PM: Run `npm audit` for details.
+5:07:15 PM: npm warn exec The following package was not found and will be installed: vite@6.3.5
+5:07:18 PM: failed to load config from /opt/build/repo/vite.config.ts
+5:07:18 PM: error during build:
+5:07:18 PM: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'vite' imported from /opt/build/repo/node_modules/.vite-temp/vite.config.ts.timestamp-1754568438305-98da7751cffc7.mjs
+5:07:18 PM:     at new NodeError (node:internal/errors:405:5)
+5:07:18 PM:     at packageResolve (node:internal/modules/esm/resolve:916:9)
+5:07:18 PM:     at moduleResolve (node:internal/modules/esm/resolve:973:20)
+5:07:18 PM:     at defaultResolve (node:internal/modules/esm/resolve:1206:11)
+5:07:18 PM:     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:404:12)
+5:07:18 PM:     at ModuleLoader.resolve (node:internal/modules/esm/loader:373:25)
+5:07:18 PM:     at ModuleLoader.getModuleJob (node:internal/modules/esm/loader:250:38)
+5:07:18 PM:     at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:39)
+5:07:18 PM:     at link (node:internal/modules/esm/module_job:75:36)
+5:07:18 PM: ​
+5:07:18 PM: "build.command" failed                                        
+5:07:18 PM: ────────────────────────────────────────────────────────────────
+5:07:18 PM: ​
+5:07:18 PM:   Error message
+5:07:18 PM:   Command failed with exit code 1: npm install && npx vite build (https://ntl.fyi/exit-code-1)
+5:07:18 PM: ​
+5:07:18 PM:   Error location
+5:07:18 PM:   In build.command from netlify.toml:
+5:07:18 PM:   npm install && npx vite build
+5:07:18 PM: ​
+5:07:18 PM:   Resolved config
+5:07:18 PM:   build:
+5:07:18 PM:     command: npm install && npx vite build
+5:07:18 PM:     commandOrigin: config
+5:07:18 PM:     environment:
+5:07:18 PM:       - NODE_VERSION
+5:07:18 PM:       - VITE_OPENWEATHER_API_KEY
+5:07:18 PM:       - NODE_ENV
+5:07:18 PM:     publish: /opt/build/repo/dist
+5:07:18 PM:     publishOrigin: config
+5:07:18 PM:   redirects:
+5:07:19 PM: Failed during stage 'building site': Build script returned non-zero exit code: 2 (https://ntl.fyi/exit-code-2)
+5:07:19 PM:     - from: /*
+      status: 200
+      to: /index.html
+  redirectsOrigin: config
+5:07:19 PM: Build failed due to a user error: Build script returned non-zero exit code: 2
+5:07:19 PM: Failing build: Failed to build site
+5:07:19 PM: Finished processing build request in 53.403s
